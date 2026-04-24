@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="Farmacia.WebAPI/Farmacia.WebAPI.csproj" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="Farmacia.Aplicacion/Farmacia.Aplicacion.csproj" />
+    <Project Path="Farmacia.Dominio/Farmacia.Dominio.csproj" />
+  </Folder>
+  <Folder Name="/Infraestructura/">
+    <Project Path="Farmacia.Infraestructura/Farmacia.Infraestructura.csproj" />
+  </Folder>
+  <Folder Name="/Web/">
+    <Project Path="Farmacia.Web/Farmacia.Web.csproj" Id="9e196d96-9988-41fa-bea0-0c118a167cdc" />
+  </Folder>
+</Solution>
